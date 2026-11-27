@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Quando o card está selecionado: fundo âmbar sólido -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/amber_primary" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+
+    <!-- Estado padrão: fundo escuro com borda laranja sutil -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg_card" />
+            <stroke android:width="1.5dp" android:color="@color/amber_dark" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</selector>

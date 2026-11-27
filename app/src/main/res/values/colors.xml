@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Fundo -->
+    <color name="bg_main">#121212</color>
+    <color name="bg_card">#1A1A1A</color>
+    <color name="bg_card_selected">#FF6D00</color>
+    <color name="card_stroke_default">#2E2E2E</color>
+
+    <!-- Cores da Barbearia -->
+    <color name="amber_primary">#FF6D00</color>
+    <color name="amber_dark">#E65100</color>
+    <color name="amber_light">#FFA040</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="text_dark">#121212</color>
+
+</resources>

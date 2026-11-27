@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.Barberbook"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Cor principal -->
+        <item name="colorPrimary">@color/amber_primary</item>
+        <item name="colorPrimaryDark">@color/amber_dark</item>
+        <item name="colorAccent">@color/amber_primary</item>
+
+        <!-- Fundo -->
+        <item name="android:windowBackground">@color/bg_main</item>
+
+        <!-- Barra superior -->
+        <item name="android:statusBarColor">@color/bg_main</item>
+
+        <!-- Barra inferior -->
+        <item name="android:navigationBarColor">@color/bg_main</item>
+
+        <!-- Ícones claros nas barras -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+    </style>
+
+    <style name="Theme.Barberbook"
+        parent="Base.Theme.Barberbook" />
+
+</resources>
